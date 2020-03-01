@@ -15,15 +15,15 @@ line 20 in gekko\web\vue\public\uiconfig.js => change to=>  adapter: 'postgresql
 line 60 in gekko\web\routes\baseconfig  => set your dbuser and password   
 line 112 in gekko\test\test-config.json => set your dbuser and password   
 
-command line :
-cd gekko
-npm install
-cd exchange
-npm install
-cd ..
-
-update exchanges
-cd exchange/util/genMarketFiles/
-node update-kraken.js
+command line :    
+cd gekko    
+npm install    
+cd exchange    
+npm install    
+cd ..    
+     
+update exchanges     
+cd exchange/util/genMarketFiles/     
+node update-kraken.js     
 
 
