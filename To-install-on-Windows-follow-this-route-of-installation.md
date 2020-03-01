@@ -24,6 +24,6 @@ cd ..
      
 update exchanges     
 cd exchange/util/genMarketFiles/     
-node update-kraken.js     
+node update-kraken.js     (or another)       
 
 
