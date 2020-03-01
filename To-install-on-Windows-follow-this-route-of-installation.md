@@ -1,7 +1,7 @@
-# Sort log for installing on windows
-install git (url [https://git-scm.com/download/win](https://git-scm.com/download/win))
-install npm and nodes (url  [https://www.npmjs.com/get-npm](https://www.npmjs.com/get-npm))
-
+# Sort log for installing on windows   
+install git (url [https://git-scm.com/download/win](https://git-scm.com/download/win))    
+install npm and nodes (url  [https://www.npmjs.com/get-npm](https://www.npmjs.com/get-npm))    
+     
 install postgresql (dont need to instal its management tool, but you can if you want).   
 for easier creation of a user and right assignment find on the www and instal pgAdmin v4   
 create a dbuser and password
