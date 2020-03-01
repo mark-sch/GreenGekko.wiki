@@ -27,3 +27,7 @@ cd exchange/util/genMarketFiles/
 node update-kraken.js     (or another)       
 
 
+If you launch gekko as in node gekko --ui
+And you get an error **TypeError: checkFn is not a function**
+Which might happen a few days later after you had it running, delete the okex exchange wrapper
+Which you can find under  \GreenGekko\exchange\wrappers
